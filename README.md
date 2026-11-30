@@ -360,41 +360,41 @@ UdhaarSaathi currently follows a frontend-focused architecture.
 
 User
 
-&#x20;|
+|
 
-&#x20;v
+v
 
 React + TypeScript Interface
 
-&#x20;|
+|
 
-&#x20;+---- Dashboard
++---- Dashboard
 
-&#x20;|
+|
 
-&#x20;+---- Customer Management
++---- Customer Management
 
-&#x20;|
+|
 
-&#x20;+---- Transaction Management
++---- Transaction Management
 
-&#x20;|
+|
 
-&#x20;+---- Customer Ledger
++---- Customer Ledger
 
-&#x20;|
+|
 
-&#x20;+---- Voice Command Interface
++---- Voice Command Interface
 
-&#x20;|
+|
 
-&#x20;v
+v
 
 Application State and Business Logic
 
-&#x20;|
+|
 
-&#x20;v
+v
 
 Browser LocalStorage
 
