@@ -2,7 +2,7 @@
 
 
 
-\*\*A simple, voice-enabled digital ledger that helps small shopkeepers manage customer credit and payments.\*\*
+**A simple, voice-enabled digital ledger that helps small shopkeepers manage customer credit and payments.**
 
 
 
@@ -18,53 +18,53 @@ The goal is to make digital bookkeeping accessible, convenient, and practical fo
 
 
 
-\---
+---
 
 
 
-\## Table of Contents
+## Table of Contents
 
 
 
-\- \[Problem Statement](#problem-statement)
+- [Problem Statement](#problem-statement)
 
-\- \[Our Solution](#our-solution)
+- [Our Solution](#our-solution)
 
-\- \[Key Features](#key-features)
+- [Key Features](#key-features)
 
-\- \[Target Users](#target-users)
+- [Target Users](#target-users)
 
-\- \[Technology Stack](#technology-stack)
+- [Technology Stack](#technology-stack)
 
-\- \[Application Architecture](#application-architecture)
+- [Application Architecture](#application-architecture)
 
-\- \[How It Works](#how-it-works)
+- [How It Works](#how-it-works)
 
-\- \[Voice Commands](#voice-commands)
+- [Voice Commands](#voice-commands)
 
-\- \[Getting Started](#getting-started)
+- [Getting Started](#getting-started)
 
-\- \[Run with Docker](#run-with-docker)
+- [Run with Docker](#run-with-docker)
 
-\- \[Project Structure](#project-structure)
+- [Project Structure](#project-structure)
 
-\- \[Data Storage](#data-storage)
+- [Data Storage](#data-storage)
 
-\- \[Current Limitations](#current-limitations)
+- [Current Limitations](#current-limitations)
 
-\- \[Future Scope](#future-scope)
+- [Future Scope](#future-scope)
 
-\- \[Hackathon Submission](#hackathon-submission)
+- [Hackathon Submission](#hackathon-submission)
 
-\- \[Author](#author)
-
-
-
-\---
+- [Author](#author)
 
 
 
-\## Problem Statement
+---
+
+
+
+## Problem Statement
 
 
 
@@ -76,17 +76,17 @@ Although this approach is familiar, it can create several challenges:
 
 
 
-\- Maintaining handwritten records takes time.
+- Maintaining handwritten records takes time.
 
-\- Finding a customer's previous transactions can be difficult.
+- Finding a customer's previous transactions can be difficult.
 
-\- Calculating outstanding balances manually may lead to mistakes.
+- Calculating outstanding balances manually may lead to mistakes.
 
-\- Paper records can be damaged or misplaced.
+- Paper records can be damaged or misplaced.
 
-\- Shopkeepers may find complex accounting software difficult to use.
+- Shopkeepers may find complex accounting software difficult to use.
 
-\- Customers and transactions need to be organized efficiently during busy business hours.
+- Customers and transactions need to be organized efficiently during busy business hours.
 
 
 
@@ -94,7 +94,7 @@ Small merchants need a simple, accessible, and easy-to-use digital solution that
 
 
 
-\## Our Solution
+## Our Solution
 
 
 
@@ -106,17 +106,17 @@ Instead of maintaining separate handwritten records, a shopkeeper can:
 
 
 
-1\. Add a customer to the digital khata.
+1. Add a customer to the digital khata.
 
-2\. Record credit or payment transactions.
+2. Record credit or payment transactions.
 
-3\. View the customer's transaction history.
+3. View the customer's transaction history.
 
-4\. Check outstanding balances.
+4. Check outstanding balances.
 
-5\. Search for customers quickly.
+5. Search for customers quickly.
 
-6\. Use Hindi or Hinglish voice commands to perform supported transaction actions.
+6. Use Hindi or Hinglish voice commands to perform supported transaction actions.
 
 
 
@@ -124,15 +124,15 @@ The application is designed to reduce the effort involved in everyday bookkeepin
 
 
 
-\---
+---
 
 
 
-\## Key Features
+## Key Features
 
 
 
-\### 1. Dashboard
+### 1. Dashboard
 
 
 
@@ -140,15 +140,15 @@ The dashboard provides an overview of the shop's bookkeeping activity.
 
 
 
-\- Summary of customer and transaction information
+- Summary of customer and transaction information
 
-\- Overview of credit and payment activity
+- Overview of credit and payment activity
 
-\- Quick access to important application sections
+- Quick access to important application sections
 
 
 
-\### 2. Customer Management
+### 2. Customer Management
 
 
 
@@ -156,19 +156,19 @@ Manage customer records from one place.
 
 
 
-\- Add new customers
+- Add new customers
 
-\- Store customer names and optional phone numbers
+- Store customer names and optional phone numbers
 
-\- Set an optional opening balance
+- Set an optional opening balance
 
-\- Edit customer details
+- Edit customer details
 
-\- Delete customer records with confirmation
+- Delete customer records with confirmation
 
 
 
-\### 3. Digital Khata and Transactions
+### 3. Digital Khata and Transactions
 
 
 
@@ -176,19 +176,19 @@ Maintain customer credit and payment records digitally.
 
 
 
-\- Record credit transactions
+- Record credit transactions
 
-\- Record payment transactions
+- Record payment transactions
 
-\- Associate transactions with customers
+- Associate transactions with customers
 
-\- View transaction history
+- View transaction history
 
-\- Track customer balances
+- Track customer balances
 
 
 
-\### 4. Customer Ledger
+### 4. Customer Ledger
 
 
 
@@ -196,15 +196,15 @@ Each customer has a transaction history that helps the shopkeeper understand the
 
 
 
-\- View previous transactions
+- View previous transactions
 
-\- Review credit and payment entries
+- Review credit and payment entries
 
-\- Track the customer's outstanding balance
+- Track the customer's outstanding balance
 
 
 
-\### 5. Voice-Enabled Transactions
+### 5. Voice-Enabled Transactions
 
 
 
@@ -216,17 +216,17 @@ The voice workflow is designed to make bookkeeping faster and more convenient fo
 
 
 
-\- Recognize supported transaction commands
+- Recognize supported transaction commands
 
-\- Parse transaction details
+- Parse transaction details
 
-\- Display a confirmation before saving
+- Display a confirmation before saving
 
-\- Record the transaction after confirmation
+- Record the transaction after confirmation
 
 
 
-\### 6. Customer Search
+### 6. Customer Search
 
 
 
@@ -238,7 +238,7 @@ This is especially useful when a shop has multiple customers and the shopkeeper 
 
 
 
-\### 7. Local Data Persistence
+### 7. Local Data Persistence
 
 
 
@@ -250,7 +250,7 @@ This allows the current prototype to work without requiring a remote database se
 
 
 
-\### 8. Demo Login
+### 8. Demo Login
 
 
 
@@ -258,11 +258,11 @@ The application includes a demo login/logout flow for demonstrating the interfac
 
 
 
-\*\*Note:\*\* The current login is intended for demonstration purposes and is not production-grade authentication.
+**Note:** The current login is intended for demonstration purposes and is not production-grade authentication.
 
 
 
-\### 9. Simple Navigation
+### 9. Simple Navigation
 
 
 
@@ -270,13 +270,13 @@ The application includes navigation for:
 
 
 
-\- Dashboard
+- Dashboard
 
-\- Customers
+- Customers
 
-\- Transactions
+- Transactions
 
-\- Settings
+- Settings
 
 
 
@@ -284,11 +284,11 @@ The interface is designed to keep common bookkeeping actions easy to access.
 
 
 
-\---
+---
 
 
 
-\## Target Users
+## Target Users
 
 
 
@@ -296,29 +296,29 @@ UdhaarSaathi is designed for:
 
 
 
-\- Small shopkeepers
+- Small shopkeepers
 
-\- Kirana store owners
+- Kirana store owners
 
-\- Local retailers
+- Local retailers
 
-\- Small merchants
+- Small merchants
 
-\- Businesses that maintain customer credit records
+- Businesses that maintain customer credit records
 
-\- Users transitioning from paper-based khata books to digital bookkeeping
-
-
-
-The project focuses on the \*\*Livelihoods and Small Business\*\* theme.
+- Users transitioning from paper-based khata books to digital bookkeeping
 
 
 
-\---
+The project focuses on the **Livelihoods and Small Business** theme.
 
 
 
-\## Technology Stack
+---
+
+
+
+## Technology Stack
 
 
 
@@ -344,11 +344,11 @@ The project focuses on the \*\*Livelihoods and Small Business\*\* theme.
 
 
 
-\---
+---
 
 
 
-\## Application Architecture
+## Application Architecture
 
 
 
@@ -410,59 +410,59 @@ For Docker deployment, the frontend is built into static production assets and s
 
 
 
-\---
+---
 
 
 
-\## How It Works
+## How It Works
 
 
 
-\### Customer Management Workflow
+### Customer Management Workflow
 
 
 
-1\. The shopkeeper opens the Customers section.
+1. The shopkeeper opens the Customers section.
 
-2\. A new customer is added with the required details.
+2. A new customer is added with the required details.
 
-3\. The customer appears in the customer list.
+3. The customer appears in the customer list.
 
-4\. The shopkeeper can open the customer's ledger.
+4. The shopkeeper can open the customer's ledger.
 
-5\. Customer details can be updated when necessary.
-
-
-
-\### Transaction Workflow
+5. Customer details can be updated when necessary.
 
 
 
-1\. The shopkeeper selects a customer.
-
-2\. A credit or payment transaction is entered.
-
-3\. The transaction is associated with the customer.
-
-4\. The ledger and balance information are updated.
-
-5\. The transaction remains available in the application.
+### Transaction Workflow
 
 
 
-\### Voice Transaction Workflow
+1. The shopkeeper selects a customer.
+
+2. A credit or payment transaction is entered.
+
+3. The transaction is associated with the customer.
+
+4. The ledger and balance information are updated.
+
+5. The transaction remains available in the application.
 
 
 
-1\. The user provides a supported voice command.
+### Voice Transaction Workflow
 
-2\. The application processes the command.
 
-3\. The transaction details are parsed.
 
-4\. The application displays the interpreted details for confirmation.
+1. The user provides a supported voice command.
 
-5\. The transaction is saved after confirmation.
+2. The application processes the command.
+
+3. The transaction details are parsed.
+
+4. The application displays the interpreted details for confirmation.
+
+5. The transaction is saved after confirmation.
 
 
 
@@ -470,11 +470,11 @@ This confirmation step helps prevent accidental transaction entries caused by in
 
 
 
-\---
+---
 
 
 
-\## Voice Commands
+## Voice Commands
 
 
 
@@ -504,15 +504,15 @@ The exact command interpretation depends on the supported voice parser and the i
 
 
 
-\---
+---
 
 
 
-\## Getting Started
+## Getting Started
 
 
 
-\### Prerequisites
+### Prerequisites
 
 
 
@@ -520,15 +520,15 @@ Install the following:
 
 
 
-\- Node.js
+- Node.js
 
-\- npm
+- npm
 
-\- Git
+- Git
 
 
 
-\### 1. Clone the Repository
+### 1. Clone the Repository
 
 
 
@@ -540,7 +540,7 @@ git clone https://github.com/ekramzafar/UdhaarSaathi.git
 
 
 
-\### 2. Navigate to the Application
+### 2. Navigate to the Application
 
 
 
@@ -556,7 +556,7 @@ If the application is inside a subfolder of the repository, enter that folder be
 
 
 
-\### 3. Install Dependencies
+### 3. Install Dependencies
 
 
 
@@ -568,7 +568,7 @@ npm install
 
 
 
-\### 4. Start the Development Server
+### 4. Start the Development Server
 
 
 
@@ -588,7 +588,7 @@ Open that URL in your browser to use the application.
 
 
 
-\### 5. Create a Production Build
+### 5. Create a Production Build
 
 
 
@@ -604,11 +604,11 @@ This command runs the TypeScript build checks and creates the production fronten
 
 
 
-\---
+---
 
 
 
-\## Run with Docker
+## Run with Docker
 
 
 
@@ -616,17 +616,17 @@ UdhaarSaathi includes a Docker setup for building and running the production fro
 
 
 
-\### Prerequisites
+### Prerequisites
 
 
 
-\- Docker Desktop installed
+- Docker Desktop installed
 
-\- Docker Engine running
+- Docker Engine running
 
 
 
-\### 1. Build the Docker Image
+### 1. Build the Docker Image
 
 
 
@@ -642,7 +642,7 @@ docker build -t udhaarsaathi .
 
 
 
-\### 2. Start the Container
+### 2. Start the Container
 
 
 
@@ -654,7 +654,7 @@ docker run -d -p 8080:80 --name udhaarsaathi-app udhaarsaathi
 
 
 
-\### 3. Open the Application
+### 3. Open the Application
 
 
 
@@ -674,7 +674,7 @@ The application will be served by Nginx inside the Docker container.
 
 
 
-\### Stop the Container
+### Stop the Container
 
 
 
@@ -686,7 +686,7 @@ docker stop udhaarsaathi-app
 
 
 
-\### Start It Again
+### Start It Again
 
 
 
@@ -698,7 +698,7 @@ docker start udhaarsaathi-app
 
 
 
-\### Remove the Container
+### Remove the Container
 
 
 
@@ -714,11 +714,11 @@ This removes the container, not the Docker image or your source code.
 
 
 
-\---
+---
 
 
 
-\## Project Structure
+## Project Structure
 
 
 
@@ -782,11 +782,11 @@ The exact contents of the `src` directory may evolve as the project develops.
 
 
 
-\---
+---
 
 
 
-\## Data Storage
+## Data Storage
 
 
 
@@ -794,29 +794,29 @@ The current version uses browser LocalStorage for application data.
 
 
 
-\### Benefits
+### Benefits
 
 
 
-\- No separate database setup is required for the prototype.
+- No separate database setup is required for the prototype.
 
-\- Data remains available after refreshing the page in the same browser.
+- Data remains available after refreshing the page in the same browser.
 
-\- The application can be demonstrated without a backend server.
-
-
-
-\### Important Limitations
+- The application can be demonstrated without a backend server.
 
 
 
-\- Data is stored locally in the browser.
+### Important Limitations
 
-\- Data is not automatically synchronized across devices.
 
-\- Clearing browser storage can remove locally stored application data.
 
-\- LocalStorage is not a substitute for secure, centralized production storage.
+- Data is stored locally in the browser.
+
+- Data is not automatically synchronized across devices.
+
+- Clearing browser storage can remove locally stored application data.
+
+- LocalStorage is not a substitute for secure, centralized production storage.
 
 
 
@@ -824,11 +824,11 @@ For production use, a backend and database would be needed to support secure acc
 
 
 
-\---
+---
 
 
 
-\## Current Limitations
+## Current Limitations
 
 
 
@@ -836,15 +836,15 @@ UdhaarSaathi is currently a hackathon prototype.
 
 
 
-\- Authentication is demo-only.
+- Authentication is demo-only.
 
-\- Application data is stored locally in the browser.
+- Application data is stored locally in the browser.
 
-\- There is no centralized backend database in the current version.
+- There is no centralized backend database in the current version.
 
-\- Multi-user synchronization is not implemented.
+- Multi-user synchronization is not implemented.
 
-\- Production-grade authorization and data security require further development.
+- Production-grade authorization and data security require further development.
 
 
 
@@ -852,11 +852,11 @@ These limitations define the next stage of development rather than the intended 
 
 
 
-\---
+---
 
 
 
-\## Future Scope
+## Future Scope
 
 
 
@@ -864,77 +864,77 @@ The project can be extended with the following capabilities:
 
 
 
-\### Backend and Database
+### Backend and Database
 
 
 
-\- Build a secure backend API.
+- Build a secure backend API.
 
-\- Add centralized database storage.
+- Add centralized database storage.
 
-\- Support customer and transaction synchronization.
+- Support customer and transaction synchronization.
 
-\- Implement secure user authentication.
-
-
-
-\### Business Features
+- Implement secure user authentication.
 
 
 
-\- Generate customer statements.
-
-\- Export ledgers as PDF or CSV.
-
-\- Add payment reminders.
-
-\- Provide daily and monthly business summaries.
-
-\- Support multiple shops and business accounts.
+### Business Features
 
 
 
-\### Voice and Accessibility
+- Generate customer statements.
+
+- Export ledgers as PDF or CSV.
+
+- Add payment reminders.
+
+- Provide daily and monthly business summaries.
+
+- Support multiple shops and business accounts.
 
 
 
-\- Improve Hindi and regional-language voice recognition.
-
-\- Add more natural voice interactions.
-
-\- Improve transaction parsing and error handling.
-
-\- Support additional accessibility features.
+### Voice and Accessibility
 
 
 
-\### Reliability and Security
+- Improve Hindi and regional-language voice recognition.
+
+- Add more natural voice interactions.
+
+- Improve transaction parsing and error handling.
+
+- Support additional accessibility features.
 
 
 
-\- Add automated backups.
-
-\- Implement role-based access control.
-
-\- Improve data validation.
-
-\- Add automated testing and monitoring.
+### Reliability and Security
 
 
 
-\---
+- Add automated backups.
+
+- Implement role-based access control.
+
+- Improve data validation.
+
+- Add automated testing and monitoring.
 
 
 
-\## Hackathon Submission
+---
 
 
 
-\*\*Project Name:\*\* UdhaarSaathi  
+## Hackathon Submission
 
-\*\*Theme:\*\* Livelihoods and Small Business  
 
-\*\*Repository:\*\* \[GitHub — UdhaarSaathi](https://github.com/ekramzafar/UdhaarSaathi)
+
+**Project Name:** UdhaarSaathi  
+
+**Theme:** Livelihoods and Small Business  
+
+**Repository:** [GitHub — UdhaarSaathi](https://github.com/ekramzafar/UdhaarSaathi)
 
 
 
@@ -942,15 +942,15 @@ The project demonstrates how a simple digital tool and voice-enabled interaction
 
 
 
-\---
+---
 
 
 
-\## Author
+## Author
 
 
 
-\*\*Ekram Zafar\*\*
+**Ekram Zafar**
 
 
 
@@ -958,15 +958,15 @@ B.Tech — Computer Science and Engineering
 
 
 
-GitHub: \[@ekramzafar](https://github.com/ekramzafar)
+GitHub: [@ekramzafar](https://github.com/ekramzafar)
 
 
 
-\---
+---
 
 
 
-\*UdhaarSaathi — Making everyday khata management simpler for small businesses.\*
+*UdhaarSaathi — Making everyday khata management simpler for small businesses.*
 
 
 
