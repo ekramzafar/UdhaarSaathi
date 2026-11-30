@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+html {
+  min-width: 320px;
+  background: #f7f9f7;
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
